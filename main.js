@@ -42,7 +42,7 @@ console.log(typeof direccion);
 
 //Object (estructura de datos con propiedades)
 let persona = {
-  nombre: "Diego",
+  nombre: "Luis",
   edad: "22",
   ciudad: "CDMX",
 };
